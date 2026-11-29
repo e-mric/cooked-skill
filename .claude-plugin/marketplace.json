@@ -1,6 +1,10 @@
 {
 	"name": "ismyappcooked",
-	"owner": { "name": "Is My App Cooked?", "url": "https://ismyappcooked.com" },
+	"description": "Is My App Cooked? tools for coding agents: clone-risk score, leaked-key check and security header fixes.",
+	"owner": {
+		"name": "Is My App Cooked?",
+		"url": "https://ismyappcooked.com"
+	},
 	"plugins": [
 		{
 			"name": "cooked",
