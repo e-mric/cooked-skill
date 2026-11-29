@@ -1,0 +1,11 @@
+{
+	"name": "ismyappcooked",
+	"owner": { "name": "Is My App Cooked?", "url": "https://ismyappcooked.com" },
+	"plugins": [
+		{
+			"name": "cooked",
+			"source": "./",
+			"description": "Score how easily AI could clone your app, find keys leaked in your build, and fix your security headers."
+		}
+	]
+}

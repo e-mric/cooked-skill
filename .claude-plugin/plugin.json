@@ -1,0 +1,9 @@
+{
+	"name": "cooked",
+	"version": "0.1.0",
+	"description": "Is My App Cooked? for your coding agent: score how easily AI could clone your app, find keys leaked in your build, and fix your security headers.",
+	"author": { "name": "Is My App Cooked?", "url": "https://ismyappcooked.com" },
+	"homepage": "https://ismyappcooked.com",
+	"license": "MIT",
+	"keywords": ["security", "headers", "secrets", "clone", "moat", "audit"]
+}
